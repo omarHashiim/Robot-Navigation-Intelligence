@@ -1,0 +1,120 @@
+
+============================================================
+Decision Tree
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.99      0.99      0.99       441
+ Sharp-Right-Turn       1.00      0.99      0.99       420
+ Slight-Left-Turn       0.97      0.97      0.97        66
+Slight-Right-Turn       0.98      0.99      0.99       165
+
+         accuracy                           0.99      1092
+        macro avg       0.98      0.99      0.98      1092
+     weighted avg       0.99      0.99      0.99      1092
+
+
+============================================================
+Extra Trees
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.98      0.98      0.98       441
+ Sharp-Right-Turn       0.99      0.98      0.98       420
+ Slight-Left-Turn       0.97      0.97      0.97        66
+Slight-Right-Turn       0.96      0.98      0.97       165
+
+         accuracy                           0.98      1092
+        macro avg       0.97      0.98      0.98      1092
+     weighted avg       0.98      0.98      0.98      1092
+
+
+============================================================
+Gradient Boosting
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.99      1.00      1.00       441
+ Sharp-Right-Turn       1.00      1.00      1.00       420
+ Slight-Left-Turn       1.00      0.97      0.98        66
+Slight-Right-Turn       1.00      1.00      1.00       165
+
+         accuracy                           1.00      1092
+        macro avg       1.00      0.99      0.99      1092
+     weighted avg       1.00      1.00      1.00      1092
+
+
+============================================================
+Knn
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.85      0.85      0.85       441
+ Sharp-Right-Turn       0.87      0.89      0.88       420
+ Slight-Left-Turn       0.92      0.88      0.90        66
+Slight-Right-Turn       0.83      0.78      0.81       165
+
+         accuracy                           0.86      1092
+        macro avg       0.87      0.85      0.86      1092
+     weighted avg       0.86      0.86      0.86      1092
+
+
+============================================================
+Logistic Regression
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.83      0.60      0.70       441
+ Sharp-Right-Turn       0.75      0.64      0.69       420
+ Slight-Left-Turn       0.45      0.92      0.60        66
+Slight-Right-Turn       0.50      0.82      0.62       165
+
+         accuracy                           0.67      1092
+        macro avg       0.63      0.75      0.65      1092
+     weighted avg       0.73      0.67      0.68      1092
+
+
+============================================================
+Mlp Neural Network
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.89      0.90      0.89       441
+ Sharp-Right-Turn       0.92      0.92      0.92       420
+ Slight-Left-Turn       0.89      0.85      0.87        66
+Slight-Right-Turn       0.86      0.84      0.85       165
+
+         accuracy                           0.90      1092
+        macro avg       0.89      0.88      0.88      1092
+     weighted avg       0.90      0.90      0.90      1092
+
+
+============================================================
+Random Forest
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.99      0.99      0.99       441
+ Sharp-Right-Turn       1.00      1.00      1.00       420
+ Slight-Left-Turn       0.98      0.98      0.98        66
+Slight-Right-Turn       0.97      0.99      0.98       165
+
+         accuracy                           0.99      1092
+        macro avg       0.99      0.99      0.99      1092
+     weighted avg       0.99      0.99      0.99      1092
+
+
+============================================================
+Svm
+============================================================
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.93      0.79      0.85       441
+ Sharp-Right-Turn       0.92      0.91      0.92       420
+ Slight-Left-Turn       0.80      0.97      0.88        66
+Slight-Right-Turn       0.70      0.94      0.81       165
+
+         accuracy                           0.87      1092
+        macro avg       0.84      0.90      0.86      1092
+     weighted avg       0.88      0.87      0.87      1092
+

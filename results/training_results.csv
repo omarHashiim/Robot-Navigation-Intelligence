@@ -1,0 +1,9 @@
+Model,Training Time (seconds),Status
+Logistic Regression,0.054,Completed
+KNN,0.005,Completed
+SVM,2.633,Completed
+Decision Tree,0.048,Completed
+Random Forest,0.394,Completed
+Extra Trees,0.3,Completed
+Gradient Boosting,6.603,Completed
+MLP Neural Network,1.008,Completed

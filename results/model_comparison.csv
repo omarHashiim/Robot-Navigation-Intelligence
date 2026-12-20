@@ -1,0 +1,9 @@
+Model,Accuracy,Precision,Recall,F1-Score,Prediction Time (seconds)
+Gradient Boosting,0.9963,0.9964,0.9963,0.9963,0.0069
+Random Forest,0.9918,0.9918,0.9918,0.9918,0.04877
+Decision Tree,0.989,0.9891,0.989,0.989,0.00037
+Extra Trees,0.978,0.9781,0.978,0.978,0.05091
+Mlp Neural Network,0.8965,0.8964,0.8965,0.8964,0.0016
+Svm,0.8709,0.8836,0.8709,0.872,0.2048
+Knn,0.8599,0.8597,0.8599,0.8596,0.06507
+Logistic Regression,0.6712,0.725,0.6712,0.6782,0.00038
