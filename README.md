@@ -17,6 +17,23 @@ The model predicts one of four movement classes:
 
 The dashboard lets users inspect sensor readings, select a dataset sample, view the predicted movement and class probabilities, and compare the evaluated algorithms.
 
+## Dashboard Screenshots
+
+### 1. Overview
+![Dashboard Overview](assets/overview.png)
+
+### 2. Robot Control
+![Robot Control](assets/robot_control.png)
+
+### 3. Model Comparison
+![Model Comparison](assets/model_comparison.png)
+
+### 4. Performance Analytics
+![Performance Analytics](assets/performance_analytics.png)
+
+### 5. About Project
+![About Project](assets/About%20Project.png)
+
 ## Dataset
 
 - **Dataset:** Wall-Following Robot Navigation Data
